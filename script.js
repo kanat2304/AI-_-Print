@@ -14,6 +14,7 @@ const translations = {
         'nav.solutions': 'Solutions',
         'nav.future': 'Future',
         'nav.tools': 'AI Tools',
+        'nav.slot': 'Slot Machine',
         
         // CMYK Reveal
         'cmyk.printing': 'Printing...',
@@ -95,27 +96,22 @@ const translations = {
         'calc.savings': 'Savings',
         'calc.ethicsPrice': 'But what\'s the price of ethics?',
         
-        // Ethics
-        'ethics.title1': 'Ethical',
-        'ethics.title2': 'Code',
-        'ethics.subtitle': 'Take the pledge for ethical AI use',
-        'ethics.yourName': 'Your name',
-        'ethics.pledge1': 'I will indicate that work was created with AI',
-        'ethics.pledge2': 'I will not use living artists\' style without permission',
-        'ethics.pledge3': 'I will verify facts before printing',
-        'ethics.pledge4': 'I will respect creators\' copyright',
-        'ethics.pledge5': 'I will be transparent in using AI technologies',
-        'ethics.submit': 'Sign the Code',
-        'ethics.nameError': 'Enter a valid name (minimum 2 characters)',
-        'ethics.pledgeError': 'Please check all items in the code',
-        
-        // Certificate
-        'cert.title': 'CERTIFICATE',
-        'cert.subtitle': 'Ethical AI Use',
-        'cert.confirms': ' hereby confirms that',
-        'cert.pledge': 'has undertaken obligations for ethical use of artificial intelligence in printing activities',
-        'cert.date': 'Date',
-        'cert.print': 'Print Certificate',
+        // Mockup Generator
+        'mockup.title1': 'AI Mockup',
+        'mockup.title2': 'Generator',
+        'mockup.subtitle': 'Preview your design on real products',
+        'mockup.book': 'Book',
+        'mockup.package': 'Package',
+        'mockup.banner': 'Banner',
+        'mockup.uploadHint': 'Upload design or generate AI',
+        'mockup.upload': 'Upload file',
+        'mockup.generate': 'Generate AI Design',
+        'mockup.ready': 'Ready to generate',
+        'mockup.analyzing': 'Analyzing composition...',
+        'mockup.colors': 'Selecting colors...',
+        'mockup.rendering': 'Rendering design...',
+        'mockup.complete': 'Generation complete!',
+        'mockup.gallery': 'AI design variants:',
         
         // Future
         'future.title1': 'Future',
@@ -168,6 +164,35 @@ const translations = {
         'fire.modalText': 'You saved the budget. But your product lost its soul. Beautiful logo, original texts and unique style were replaced with standard templates.',
         'fire.restore': 'Restore designer',
         'fire.accept': 'Leave as is',
+        
+        // AI Scanner
+        'scanner.title1': 'Smart',
+        'scanner.title2': 'Preflight',
+        'scanner.subtitle': '',
+        'scanner.check1': 'Resolution',
+        'scanner.check2': 'Color Profile',
+        'scanner.check3': 'Bleed Marks',
+        'scanner.scanBtn': 'Start Check',
+        'scanner.fixBtn': 'Fix with AI',
+        'scanner.scanning': 'Scanning...',
+        'scanner.fixing': 'Fixing...',
+        'scanner.ready': 'Layout ready for printing!',
+        'scanner.errorResolution': 'Error: Low resolution (72 DPI)',
+        'scanner.errorColor': 'Error: RGB color profile',
+        'scanner.errorBleed': 'Error: No bleed marks',
+        'scanner.fixResolution': 'Fixed: Upscaled to 300 DPI',
+        'scanner.fixColor': 'Fixed: Converted to CMYK ISO Coated v2',
+        'scanner.fixBleed': 'Fixed: 3mm bleed added',
+        
+        // Concept Generator
+        'concept.title1': 'Idea',
+        'concept.title2': 'Generator',
+        'concept.subtitle': 'Get an idea for your design',
+        'concept.press': 'Click',
+        'concept.formatLabel': 'Format',
+        'concept.styleLabel': 'Style',
+        'concept.elementLabel': 'Element',
+        'concept.generate': 'Generate',
         
         // AI Tools
         'aiTools.title': 'AI Photo Tools',
@@ -234,6 +259,15 @@ const translations = {
         'footer.social': 'Social Media',
         'footer.copyright': '© 2026 AI_Print. All rights reserved.',
         
+        // Slot Machine
+        'slot.title1': 'Slot Machine',
+        'slot.title2': 'Ideas',
+        'slot.subtitle': 'Click the button to get a design idea',
+        'slot.style': 'Style',
+        'slot.product': 'Product',
+        'slot.color': 'Color',
+        'slot.spin': 'Try Your Luck',
+        
         // Modals
         'modal.copyright.title': 'Copyright and Originality',
         'modal.copyright.problem': 'Problem',
@@ -274,7 +308,11 @@ const translations = {
         'modal.jobs.old2': 'Printers',
         'modal.jobs.new2': 'Digital ecosystem operators',
         'modal.jobs.old3': 'Editors',
-        'modal.jobs.new3': 'AI content editors'
+        'modal.jobs.new3': 'AI content editors',
+        
+        // AI Scanner Modal
+        'modal.scanner.title': 'AI-Technologist: Layout Check',
+        'modal.scanner.desc': 'AI is not the enemy, but a helper that saves from defects. Try smart preflight check before printing.',
     },
     
     ru: {
@@ -284,6 +322,7 @@ const translations = {
         'nav.solutions': 'Решения',
         'nav.future': 'Будущее',
         'nav.tools': 'ИИ-Инструменты',
+        'nav.slot': 'Слот-машина',
         
         // CMYK Reveal
         'cmyk.printing': 'Печать...',
@@ -365,27 +404,22 @@ const translations = {
         'calc.savings': 'Экономия',
         'calc.ethicsPrice': 'Но какова цена этики?',
         
-        // Ethics
-        'ethics.title1': 'Этический',
-        'ethics.title2': 'Кодекс',
-        'ethics.subtitle': 'Прими обязательства по этичному использованию ИИ',
-        'ethics.yourName': 'Ваше имя',
-        'ethics.pledge1': 'Я буду указывать, что работа создана с помощью ИИ',
-        'ethics.pledge2': 'Я не буду использовать стиль живых художников без разрешения',
-        'ethics.pledge3': 'Я буду проверять факты перед печатью',
-        'ethics.pledge4': 'Я буду уважать авторские права создателей',
-        'ethics.pledge5': 'Я буду прозрачен в использовании ИИ-технологий',
-        'ethics.submit': 'Подписать Кодекс',
-        'ethics.nameError': 'Введите корректное имя (минимум 2 символа)',
-        'ethics.pledgeError': 'Пожалуйста, отметьте все пункты кодекса',
-        
-        // Certificate
-        'cert.title': 'СЕРТИФИКАТ',
-        'cert.subtitle': 'Этичного использования ИИ',
-        'cert.confirms': ' настоящим подтверждает, что',
-        'cert.pledge': 'принял на себя обязательства по этичному использованию искусственного интеллекта в полиграфической деятельности',
-        'cert.date': 'Дата',
-        'cert.print': 'Распечатать Сертификат',
+        // Mockup Generator
+        'mockup.title1': 'ИИ-Визуализатор',
+        'mockup.title2': 'Тиража',
+        'mockup.subtitle': 'Примерите ваш дизайн на реальный продукт',
+        'mockup.book': 'Книга',
+        'mockup.package': 'Упаковка',
+        'mockup.banner': 'Баннер',
+        'mockup.uploadHint': 'Загрузите дизайн или сгенерируйте ИИ',
+        'mockup.upload': 'Загрузить файл',
+        'mockup.generate': 'Сгенерировать ИИ-дизайн',
+        'mockup.ready': 'Готов к генерации',
+        'mockup.analyzing': 'Анализ композиции...',
+        'mockup.colors': 'Подбор цветов...',
+        'mockup.rendering': 'Рендеринг дизайна...',
+        'mockup.complete': 'Генерация завершена!',
+        'mockup.gallery': 'ИИ-варианты дизайна:',
         
         // Future
         'future.title1': 'Будущее',
@@ -438,6 +472,25 @@ const translations = {
         'fire.modalText': 'Вы сэкономили бюджет. Но ваш продукт потерял душу. Красивый логотип, авторские тексты и уникальный стиль были заменены стандартными шаблонами.',
         'fire.restore': 'Восстановить дизайнера',
         'fire.accept': 'Оставить как есть',
+        
+        // AI Scanner
+        'scanner.title1': 'Интеллектуальная',
+        'scanner.title2': 'Проверка',
+        'scanner.subtitle': '',
+        'scanner.check1': 'Разрешение',
+        'scanner.check2': 'Цветовой профиль',
+        'scanner.check3': 'Вылеты под обрез',
+        'scanner.scanBtn': 'Запустить проверку',
+        'scanner.fixBtn': 'Исправить с AI',
+        'scanner.scanning': 'Сканирование...',
+        'scanner.fixing': 'Исправление...',
+        'scanner.ready': 'Макет готов к печати!',
+        'scanner.errorResolution': 'Ошибка: Низкое разрешение (72 DPI)',
+        'scanner.errorColor': 'Ошибка: Цветовая модель RGB',
+        'scanner.errorBleed': 'Ошибка: Нет вылетов под обрез',
+        'scanner.fixResolution': 'Исправлено: Улучшено до 300 DPI',
+        'scanner.fixColor': 'Исправлено: Конвертировано в CMYK ISO Coated v2',
+        'scanner.fixBleed': 'Исправлено: Добавлены вылеты 3мм',
         
         // AI Tools
         'aiTools.title': 'ИИ Фотоинструменты',
@@ -504,6 +557,15 @@ const translations = {
         'footer.social': 'Социальные сети',
         'footer.copyright': '© 2026 AI_Print. Все права защищены.',
         
+        // Slot Machine
+        'slot.title1': 'Слот-машина',
+        'slot.title2': 'Идей',
+        'slot.subtitle': 'Нажми кнопку и получи идею для дизайна',
+        'slot.style': 'Стиль',
+        'slot.product': 'Продукт',
+        'slot.color': 'Цвет',
+        'slot.spin': 'Испытать удачу',
+        
         // Modals
         'modal.copyright.title': 'Авторское право и оригинальность',
         'modal.copyright.problem': 'Проблема',
@@ -544,7 +606,11 @@ const translations = {
         'modal.jobs.old2': 'Печатники',
         'modal.jobs.new2': 'Операторы цифровых экосистем',
         'modal.jobs.old3': 'Корректоры',
-        'modal.jobs.new3': 'Редакторы ИИ-контента'
+        'modal.jobs.new3': 'Редакторы ИИ-контента',
+        
+        // AI Scanner Modal
+        'modal.scanner.title': 'AI-Технолог: Проверка макета',
+        'modal.scanner.desc': 'ИИ не враг, а помощник, который спасает от брака. Попробуйте умную проверку макета перед печатью.',
     },
     
     kz: {
@@ -554,6 +620,7 @@ const translations = {
         'nav.solutions': 'Шешімдер',
         'nav.future': 'Болашақ',
         'nav.tools': 'ЖИ-Құралдар',
+        'nav.slot': 'Слот-машина',
         
         // CMYK Reveal
         'cmyk.printing': 'Басып шығару...',
@@ -635,27 +702,22 @@ const translations = {
         'calc.savings': 'Үнемдеу',
         'calc.ethicsPrice': 'Бірақ этиканың бағасы қанша?',
         
-        // Ethics
-        'ethics.title1': 'Этикалық',
-        'ethics.title2': 'Кодекс',
-        'ethics.subtitle': 'ЖИ этикалық пайдалануға міндеттеме алыңыз',
-        'ethics.yourName': 'Сіздің атыңыз',
-        'ethics.pledge1': 'Мен жұмыс ЖИ көмегімен жасалғанын көрсетемін',
-        'ethics.pledge2': 'Мен тірі суретшілердің стилін рұқсатсыз пайдаланбаймын',
-        'ethics.pledge3': 'Мен басып шығарудан бұрын фактілерді тексеремін',
-        'ethics.pledge4': 'Мен авторлардың авторлық құқықтарын құрметтеймін',
-        'ethics.pledge5': 'Мен ЖИ-технологияларды пайдалануда ашық боламын',
-        'ethics.submit': 'Кодексті қол қою',
-        'ethics.nameError': 'Жарамды атыңызды енгізіңіз (минимум 2 таңба)',
-        'ethics.pledgeError': 'Кодекстің барлық пункттерін белгілеңіз',
-        
-        // Certificate
-        'cert.title': 'СЕРТИФИКАТ',
-        'cert.subtitle': 'ЖИ этикалық пайдалану',
-        'cert.confirms': ' растайды, кім',
-        'cert.pledge': 'полиграфиялық қызметте жасанды интеллектті этикалық пайдалану бойынша міндеттемелер қабылдады',
-        'cert.date': 'Күні',
-        'cert.print': 'Сертификатты басып шығару',
+        // Mockup Generator
+        'mockup.title1': 'ЖИ-Визуализатор',
+        'mockup.title2': 'Тираж',
+        'mockup.subtitle': 'Дизайныңызды нақты өнімге көріңіз',
+        'mockup.book': 'Кітап',
+        'mockup.package': 'Орау',
+        'mockup.banner': 'Баннер',
+        'mockup.uploadHint': 'Дизайнды жүктеңіз немесе ЖИ генерациялаңыз',
+        'mockup.upload': 'Файл жүктеу',
+        'mockup.generate': 'ЖИ-дизайн генерациялау',
+        'mockup.ready': 'Генерацияға дайын',
+        'mockup.analyzing': 'Композицияны талдау...',
+        'mockup.colors': 'Түстерді таңдау...',
+        'mockup.rendering': 'Дизайнды рендерлеу...',
+        'mockup.complete': 'Генерация аяқталды!',
+        'mockup.gallery': 'ЖИ-дизайн нұсқалары:',
         
         // Future
         'future.title1': 'Болашақ',
@@ -708,6 +770,25 @@ const translations = {
         'fire.modalText': 'Бюджетті үнемдедіңіз. Бірақ сіздің өніміңіз жанын жоғалтты. Әдемі логотип, авторлық мәтіндер мен бірегей стиль стандартты үлгілермен ауыстырылды.',
         'fire.restore': 'Дизайнерді қалпына келтіру',
         'fire.accept': 'Солай қалдыру',
+        
+        // AI Scanner
+        'scanner.title1': 'Интеллектуалды',
+        'scanner.title2': 'Тексеру',
+        'scanner.subtitle': '',
+        'scanner.check1': 'Ажыратымдылық',
+        'scanner.check2': 'Түс профилі',
+        'scanner.check3': 'Бұру белгілері',
+        'scanner.scanBtn': 'Тексеруді бастау',
+        'scanner.fixBtn': 'ЖИ-мен түзету',
+        'scanner.scanning': 'Сканерлеу...',
+        'scanner.fixing': 'Түзету...',
+        'scanner.ready': 'Макет басып шығаруға дайын!',
+        'scanner.errorResolution': 'Қате: Төмен ажыратымдылық (72 DPI)',
+        'scanner.errorColor': 'Қате: RGB түс моделі',
+        'scanner.errorBleed': 'Қате: Бұру белгілері жоқ',
+        'scanner.fixResolution': 'Түзетілді: 300 DPI-ге дейін жақсартылды',
+        'scanner.fixColor': 'Түзетілді: CMYK ISO Coated v2-ге конверттелді',
+        'scanner.fixBleed': 'Түзетілді: 3мм бұру қосылды',
         
         // AI Tools
         'aiTools.title': 'ЖИ Фотоқұралдар',
@@ -814,7 +895,20 @@ const translations = {
         'modal.jobs.old2': 'Баспагерлер',
         'modal.jobs.new2': 'Цифрлық экожүйелер операторлары',
         'modal.jobs.old3': 'Корректорлар',
-        'modal.jobs.new3': 'ЖИ-контент редакторлары'
+        'modal.jobs.new3': 'ЖИ-контент редакторлары',
+        
+        // AI Scanner Modal
+        'modal.scanner.title': 'ЖИ-Технолог: Макет Тексеру',
+        'modal.scanner.desc': 'ЖИ қасар емес, ақаудан құтқаратын көмекші. Басып шығару алдында ақылды тексеруді сынап көріңіз.',
+        
+        // Slot Machine
+        'slot.title1': 'Слот-машина',
+        'slot.title2': 'Идеялар',
+        'slot.subtitle': 'Түймені басып дизайн идеясын алыңыз',
+        'slot.style': 'Стиль',
+        'slot.product': 'Өнім',
+        'slot.color': 'Түс',
+        'slot.spin': 'Сыйлықты аш'
     }
 };
 
@@ -885,10 +979,17 @@ document.addEventListener('DOMContentLoaded', () => {
     initMobileMenu();
     initScrollAnimations();
     initCalculator();
-    initEthicsCode();
     initCMYKShift();
     initGlitchText(); // 2. Glitch Text
-    initFireDesigner(); // 4. Fire Designer Button
+    initConceptGenerator(); // 4. Concept Generator
+    initMockupGenerator(); // 5. Mockup Generator
+    initCustomCursor(); // 6. Custom Cursor
+    initCursorLens(); // 7. Cursor Lens (Inverted Spot)
+    initSlotMachine(); // 8. Slot Machine (Prompt Generator)
+    initMagneticButtons(); // 9. Magnetic Buttons
+    initCMYKParallax(); // 10. CMYK Scroll Parallax
+    initSoundEffects(); // 11. Sound Effects
+    initAiScanner(); // 12. AI Scanner (Smart Preflight)
 });
 
 /**
@@ -1345,16 +1446,16 @@ function initCalculator() {
         urgencyValue.textContent = days;
         circulationValue.textContent = formatNumber(copies);
         
-        // Расчёт цены человека
-        const humanDesignCost = designs * 10000; // 10,000 за дизайн
-        const humanUrgencyCost = Math.max(0, (7 - days) * 5000); // Множитель срочности
-        const humanPrepCost = Math.ceil(copies / 1000) * 2000; // 2,000 за 1000 экземпляров
+        // Расчёт цены человека (в тенге)
+        const humanDesignCost = designs * 50000; // 50,000 ₸ за дизайн
+        const humanUrgencyCost = Math.max(0, (7 - days) * 25000); // Множитель срочности
+        const humanPrepCost = Math.ceil(copies / 1000) * 10000; // 10,000 ₸ за 1000 экземпляров
         const humanTotal = humanDesignCost + humanUrgencyCost + humanPrepCost;
         
-        // Расчёт цены ИИ
-        const aiDesignCost = designs * 200; // 200 за генерацию
-        const aiPrepCost = Math.ceil(copies / 1000) * 500; // 500 за 1000 экземпляров
-        const aiCorrectionCost = designs * 100; // 100 за корректировку
+        // Расчёт цены ИИ (в тенге)
+        const aiDesignCost = designs * 1000; // 1,000 ₸ за генерацию
+        const aiPrepCost = Math.ceil(copies / 1000) * 2500; // 2,500 ₸ за 1000 экземпляров
+        const aiCorrectionCost = designs * 500; // 500 ₸ за корректировку
         const aiTotal = aiDesignCost + aiPrepCost + aiCorrectionCost;
         
         // Обновляем отображение
@@ -1369,7 +1470,7 @@ function initCalculator() {
         aiCorrection.textContent = formatNumber(aiCorrectionCost);
         
         const savingsAmount = humanTotal - aiTotal;
-        savings.textContent = formatNumber(savingsAmount) + ' RUB';
+        savings.textContent = formatNumber(savingsAmount) + ' ₸';
     }
     
     // Добавляем обработчики событий
@@ -1379,103 +1480,6 @@ function initCalculator() {
     
     // Начальный расчёт
     calculate();
-}
-
-/**
- * ========================================
- * Ethics Code Generator
- * ========================================
- */
-function initEthicsCode() {
-    const form = document.getElementById('ethicsForm');
-    const certificate = document.getElementById('certificate');
-    const certificateName = document.getElementById('certificateName');
-    const certificateDate = document.getElementById('certificateDate');
-    const userNameInput = document.getElementById('userName');
-    const userNameError = document.getElementById('userNameError');
-    const pledgeError = document.getElementById('pledgeError');
-    
-    if (!form || !certificate) return;
-    
-    // Валидация формы
-    function validateForm() {
-        let isValid = true;
-        
-        // Проверка имени
-        const name = userNameInput.value.trim();
-        if (!name || name.length < 2) {
-            userNameError.textContent = t('ethics.nameError');
-            isValid = false;
-        } else {
-            userNameError.textContent = '';
-        }
-        
-        // Проверка чекбоксов
-        const checkboxes = form.querySelectorAll('input[type="checkbox"]');
-        let allChecked = true;
-        
-        checkboxes.forEach(cb => {
-            if (!cb.checked) allChecked = false;
-        });
-        
-        if (!allChecked) {
-            pledgeError.textContent = t('ethics.pledgeError');
-            isValid = false;
-        } else {
-            pledgeError.textContent = '';
-        }
-        
-        return isValid;
-    }
-    
-    form.addEventListener('submit', (e) => {
-        e.preventDefault();
-        
-        if (!validateForm()) {
-            return;
-        }
-        
-        // Получаем имя
-        const name = userNameInput.value.trim();
-        
-        // Генерация сертификата
-        certificateName.textContent = name;
-        
-        const today = new Date();
-        const dateStr = today.toLocaleDateString('ru-RU', {
-            year: 'numeric',
-            month: 'long',
-            day: 'numeric'
-        });
-        certificateDate.textContent = dateStr;
-        
-        // Показываем сертификат
-        certificate.classList.add('active');
-        
-        // Прокрутка к сертификату
-        certificate.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
-    
-    // Убираем сообщения об ошибках при вводе
-    userNameInput.addEventListener('input', () => {
-        if (userNameInput.value.trim().length >= 2) {
-            userNameError.textContent = '';
-        }
-    });
-    
-    // Убираем сообщение об ошибке при отметке чекбоксов
-    const checkboxes = form.querySelectorAll('input[type="checkbox"]');
-    checkboxes.forEach(cb => {
-        cb.addEventListener('change', () => {
-            let allChecked = true;
-            checkboxes.forEach(c => {
-                if (!c.checked) allChecked = false;
-            });
-            if (allChecked) {
-                pledgeError.textContent = '';
-            }
-        });
-    });
 }
 
 /**
@@ -1700,126 +1704,805 @@ function formatPrompt(text) {
 
 /**
  * ========================================
- * 4. Fire Designer Button (Ethical Trigger)
+ * 4. Concept Generator (Slot Machine for Ideas)
  * ========================================
  */
-function initFireDesigner() {
-    const fireBtn = document.querySelector('.fire-designer-btn');
-    if (!fireBtn) return;
+function initConceptGenerator() {
+    const generateBtn = document.getElementById('generateBtn');
+    if (!generateBtn) return;
     
-    const overlay = document.querySelector('.ai-optimization-overlay') || createOverlay();
-    const warningModal = document.querySelector('.ai-warning-modal') || createWarningModal();
+    // Arrays for concept generation
+    const formats = [
+        'Постер', 'Логотип', 'Визитка', 'Упаковка', 'Баннер', 'Обложка', 'Буклет', 'Каталог'
+    ];
     
-    let isDestroyed = false;
+    const styles = [
+        'Киберпанк', 'Ретро', 'Минимализм', 'Гранж', 'Винтаж', 'Поп-арт', 'Техно', 'Ар-деко'
+    ];
     
-    fireBtn.addEventListener('click', () => {
-        if (isDestroyed) return;
+    const elements = [
+        'Неон', '3D', 'Глитч', 'Металл', 'Дерево', 'Стекло', 'Пластик', 'Бетон'
+    ];
+    
+    const slotFormat = document.getElementById('slot-format');
+    const slotStyle = document.getElementById('slot-style');
+    const slotElement = document.getElementById('slot-element');
+    const resultContainer = document.getElementById('conceptResult');
+    
+    let isGenerating = false;
+    
+    generateBtn.addEventListener('click', () => {
+        if (isGenerating) return;
+        isGenerating = true;
+        generateBtn.disabled = true;
         
-        // Этап 1: Моргание зелёным
-        overlay.classList.add('flash');
+        // Clear previous result
+        if (resultContainer) {
+            resultContainer.innerHTML = '';
+        }
         
+        // Start spinning animation
+        slotFormat.classList.add('spinning');
+        slotStyle.classList.add('spinning');
+        slotElement.classList.add('spinning');
+        
+        // Spin each slot with delay
+        spinSlot(slotFormat, formats, 0);
+        spinSlot(slotStyle, styles, 1000);
+        spinSlot(slotElement, elements, 1500);
+        
+        // Stop first slot
         setTimeout(() => {
-            overlay.classList.remove('flash');
-        }, 500);
+            slotFormat.classList.remove('spinning');
+            slotFormat.classList.add('stopped');
+            setTimeout(() => slotFormat.classList.remove('stopped'), 300);
+        }, 1000);
         
-        // Этап 2: Удаление элементов
-        destroyElements();
-        
-        // Этап 3: Показ предупреждения
+        // Stop second slot
         setTimeout(() => {
-            warningModal.classList.add('active');
+            slotStyle.classList.remove('spinning');
+            slotStyle.classList.add('stopped');
+            setTimeout(() => slotStyle.classList.remove('stopped'), 300);
+        }, 1500);
+        
+        // Stop third slot and finish
+        setTimeout(() => {
+            slotElement.classList.remove('spinning');
+            slotElement.classList.add('stopped');
+            setTimeout(() => slotElement.classList.remove('stopped'), 300);
+            
+            isGenerating = false;
+            generateBtn.disabled = false;
+            
+            // Show final result
+            showResult();
         }, 2000);
     });
     
-    // Кнопка восстановления
-    const restoreBtn = warningModal.querySelector('.ai-warning-modal__btn--restore');
-    if (restoreBtn) {
-        restoreBtn.addEventListener('click', () => {
-            restoreElements();
-            warningModal.classList.remove('active');
-        });
-    }
-    
-    // Кнопка принятия
-    const acceptBtn = warningModal.querySelector('.ai-warning-modal__btn--accept');
-    if (acceptBtn) {
-        acceptBtn.addEventListener('click', () => {
-            warningModal.classList.remove('active');
-        });
-    }
-    
-    function destroyElements() {
-        document.body.classList.add('ai-destroyed');
-        isDestroyed = true;
+    function spinSlot(slot, values, delay) {
+        const valueEl = slot.querySelector('.concept-slot__value');
         
-        // Последовательное исчезновение элементов
-        const elementsToDestroy = [
-            '.logo',
-            '.hero__title-line--accent',
-            '.card',
-            '.hero__cmyk',
-            '.btn--primary'
-        ];
+        // Rapidly change values during spin
+        const spinInterval = setInterval(() => {
+            const randomIndex = Math.floor(Math.random() * values.length);
+            valueEl.textContent = values[randomIndex];
+        }, 80);
         
-        elementsToDestroy.forEach((selector, index) => {
-            setTimeout(() => {
-                const elements = document.querySelectorAll(selector);
-                elements.forEach(el => {
-                    el.style.transition = 'opacity 0.5s ease, filter 0.5s ease';
-                    el.style.opacity = '0.3';
-                    el.style.filter = 'grayscale(100%)';
-                });
-            }, index * 300);
-        });
+        // Stop spinning and set final value
+        setTimeout(() => {
+            clearInterval(spinInterval);
+            const finalIndex = Math.floor(Math.random() * values.length);
+            valueEl.textContent = values[finalIndex];
+        }, delay + 800);
     }
     
-    function restoreElements() {
-        document.body.classList.remove('ai-destroyed');
-        isDestroyed = false;
+    function showResult() {
+        if (!resultContainer) return;
         
-        const elementsToRestore = [
-            '.logo',
-            '.hero__title-line--accent',
-            '.card',
-            '.hero__cmyk',
-            '.btn--primary'
-        ];
+        const format = slotFormat.querySelector('.concept-slot__value').textContent;
+        const style = slotStyle.querySelector('.concept-slot__value').textContent;
+        const element = slotElement.querySelector('.concept-slot__value').textContent;
         
-        elementsToRestore.forEach(selector => {
-            const elements = document.querySelectorAll(selector);
-            elements.forEach(el => {
-                el.style.opacity = '';
-                el.style.filter = '';
-            });
-        });
-    }
-    
-    function createOverlay() {
-        const div = document.createElement('div');
-        div.className = 'ai-optimization-overlay';
-        document.body.appendChild(div);
-        return div;
-    }
-    
-    function createWarningModal() {
-        const modal = document.createElement('div');
-        modal.className = 'ai-warning-modal';
-        modal.innerHTML = `
-            <div class="ai-warning-modal__icon">⚠️</div>
-            <h3 class="ai-warning-modal__title">${t('fire.modalTitle')}</h3>
-            <p class="ai-warning-modal__text">
-                ${t('fire.modalText')}
-            </p>
-            <div class="ai-warning-modal__buttons">
-                <button class="ai-warning-modal__btn ai-warning-modal__btn--restore">
-                    ${t('fire.restore')}
-                </button>
-                <button class="ai-warning-modal__btn ai-warning-modal__btn--accept">
-                    ${t('fire.accept')}
-                </button>
-            </div>
+        const resultText = document.createElement('div');
+        resultText.className = 'concept-generator__result-text';
+        resultText.innerHTML = `
+            <div>${format} + ${style} + ${element}</div>
+            <div style="color: var(--cyan); margin-top: 0.5rem;">✨ Идеальное сочетание!</div>
         `;
-        document.body.appendChild(modal);
-        return modal;
+        
+        resultContainer.appendChild(resultText);
     }
+}
+
+/**
+ * ========================================
+ * 5. Mockup Generator (AI Visualizer)
+ * ========================================
+ */
+function initMockupGenerator() {
+    const mockup3D = document.getElementById('mockup3D');
+    const generateBtn = document.getElementById('generateBtn');
+    const progressFill = document.getElementById('progressFill');
+    const progressStatus = document.getElementById('progressStatus');
+    const gallery = document.getElementById('mockupGallery');
+    const galleryGrid = document.getElementById('galleryGrid');
+    const designUpload = document.getElementById('designUpload');
+    const mockupDesign = document.getElementById('mockupDesign');
+    const typeButtons = document.querySelectorAll('.mockup-type-btn');
+    
+    if (!mockup3D || !generateBtn) return;
+    
+    // AI-generated design patterns (gradients for demo)
+    const aiDesigns = [
+        'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
+        'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
+        'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
+        'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
+        'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
+        'linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)',
+        'linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%)',
+        'linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)',
+        'linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%)',
+        'linear-gradient(135deg, #d299c2 0%, #fef9d7 100%)',
+        'linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%)',
+        'linear-gradient(135deg, #cd9cf2 0%, #f6f3ff 100%)'
+    ];
+    
+    let currentType = 'book';
+    let isGenerating = false;
+    
+    // Type selector
+    typeButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            typeButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentType = btn.dataset.type;
+            
+            // Update 3D mockup class
+            mockup3D.className = 'mockup-3d';
+            if (currentType === 'package') {
+                mockup3D.classList.add('mockup-3d--package');
+            } else if (currentType === 'banner') {
+                mockup3D.classList.add('mockup-3d--banner');
+            }
+        });
+    });
+    
+    // File upload
+    if (designUpload) {
+        designUpload.addEventListener('change', (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    applyDesign(event.target.result);
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    }
+    
+    // Generate AI design
+    generateBtn.addEventListener('click', async () => {
+        if (isGenerating) return;
+        isGenerating = true;
+        
+        // Progress animation
+        const steps = [
+            { progress: 25, status: 'mockup.analyzing' },
+            { progress: 50, status: 'mockup.colors' },
+            { progress: 75, status: 'mockup.rendering' },
+            { progress: 100, status: 'mockup.complete' }
+        ];
+        
+        for (const step of steps) {
+            progressFill.style.width = step.progress + '%';
+            progressStatus.textContent = t(step.status);
+            await sleep(800);
+        }
+        
+        // Generate random designs
+        const selectedDesigns = [];
+        for (let i = 0; i < 4; i++) {
+            const randomIndex = Math.floor(Math.random() * aiDesigns.length);
+            selectedDesigns.push(aiDesigns[randomIndex]);
+        }
+        
+        // Apply first design
+        applyDesign(selectedDesigns[0]);
+        
+        // Show gallery
+        gallery.classList.add('active');
+        galleryGrid.innerHTML = '';
+        
+        selectedDesigns.forEach((design, index) => {
+            const item = document.createElement('div');
+            item.className = 'mockup-gallery__item';
+            item.style.background = design;
+            item.addEventListener('click', () => {
+                applyDesign(design);
+            });
+            galleryGrid.appendChild(item);
+        });
+        
+        // Reset progress after delay
+        setTimeout(() => {
+            progressFill.style.width = '0%';
+            progressStatus.textContent = t('mockup.ready');
+            isGenerating = false;
+        }, 2000);
+    });
+    
+    // Apply design to mockup
+    function applyDesign(design) {
+        if (design.startsWith('data:')) {
+            mockupDesign.style.background = `url(${design}) center/cover`;
+        } else {
+            mockupDesign.style.background = design;
+        }
+        mockupDesign.innerHTML = '';
+    }
+    
+    // Sleep helper
+    function sleep(ms) {
+        return new Promise(resolve => setTimeout(resolve, ms));
+    }
+    
+    // 3D rotation on mouse move
+    mockup3D.addEventListener('mousemove', (e) => {
+        if (isGenerating) return;
+        
+        const rect = mockup3D.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        
+        const centerX = rect.width / 2;
+        const centerY = rect.height / 2;
+        
+        const rotateY = ((x - centerX) / centerX) * 20;
+        const rotateX = ((centerY - y) / centerY) * 10;
+        
+        const inner = mockup3D.querySelector('.mockup-3d__inner');
+        if (inner) {
+            inner.style.transform = `rotateY(${rotateY}deg) rotateX(${rotateX}deg)`;
+        }
+    });
+    
+    mockup3D.addEventListener('mouseleave', () => {
+        const inner = mockup3D.querySelector('.mockup-3d__inner');
+        if (inner) {
+            inner.style.transform = '';
+        }
+    });
+}
+
+/**
+ * ========================================
+ * 6. Custom Cursor (Print Mark)
+ * ========================================
+ */
+function initCustomCursor() {
+    const cursor = document.getElementById('customCursor');
+    if (!cursor) return;
+    
+    // Check if device has hover capability
+    if (window.matchMedia('(hover: none)').matches) {
+        return;
+    }
+    
+    let isVisible = false;
+    
+    document.addEventListener('mousemove', (e) => {
+        if (!isVisible) {
+            cursor.classList.add('visible');
+            isVisible = true;
+        }
+        
+        cursor.style.left = e.clientX + 'px';
+        cursor.style.top = e.clientY + 'px';
+    });
+    
+    // Hover effect on interactive elements
+    const interactiveElements = document.querySelectorAll('a, button, .card, .ai-tool-card, input, .mockup-type-btn, .mockup-gallery__item');
+    
+    interactiveElements.forEach(el => {
+        el.addEventListener('mouseenter', () => {
+            cursor.classList.add('hover');
+        });
+        
+        el.addEventListener('mouseleave', () => {
+            cursor.classList.remove('hover');
+        });
+    });
+    
+    // Hide cursor when leaving window
+    document.addEventListener('mouseleave', () => {
+        cursor.classList.remove('visible');
+        isVisible = false;
+    });
+}
+
+/**
+ * ========================================
+ * 7. CMYK Scroll Parallax Effect
+ * ========================================
+ */
+function initCMYKParallax() {
+    const titles = document.querySelectorAll('.section-title, .hero__title');
+    
+    let lastScrollY = window.scrollY;
+    let scrollVelocity = 0;
+    let scrollTimeout;
+    
+    window.addEventListener('scroll', () => {
+        const currentScrollY = window.scrollY;
+        scrollVelocity = Math.abs(currentScrollY - lastScrollY);
+        lastScrollY = currentScrollY;
+        
+        // Add parallax effect when scrolling fast
+        if (scrollVelocity > 10) {
+            titles.forEach(title => {
+                title.classList.add('cmky-parallax', 'scrolling-fast');
+            });
+        }
+        
+        // Clear previous timeout
+        clearTimeout(scrollTimeout);
+        
+        // Remove effect when scrolling stops
+        scrollTimeout = setTimeout(() => {
+            titles.forEach(title => {
+                title.classList.remove('scrolling-fast');
+            });
+        }, 100);
+    });
+}
+
+/**
+ * ========================================
+ * 8. Sound Effects (Audio UI)
+ * ========================================
+ */
+function initSoundEffects() {
+    const soundToggle = document.getElementById('soundToggle');
+    let isMuted = true;
+    let audioContext = null;
+    
+    // Create audio context on first user interaction
+    function initAudio() {
+        if (!audioContext) {
+            audioContext = new (window.AudioContext || window.webkitAudioContext)();
+        }
+    }
+    
+    // Generate simple sound effects using Web Audio API
+    function playSound(type) {
+        if (isMuted || !audioContext) return;
+        
+        const oscillator = audioContext.createOscillator();
+        const gainNode = audioContext.createGain();
+        
+        oscillator.connect(gainNode);
+        gainNode.connect(audioContext.destination);
+        
+        switch(type) {
+            case 'hover':
+                oscillator.frequency.value = 800;
+                oscillator.type = 'sine';
+                gainNode.gain.value = 0.05;
+                oscillator.start();
+                oscillator.stop(audioContext.currentTime + 0.05);
+                break;
+            case 'click':
+                oscillator.frequency.value = 400;
+                oscillator.type = 'square';
+                gainNode.gain.value = 0.1;
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.1);
+                oscillator.start();
+                oscillator.stop(audioContext.currentTime + 0.1);
+                break;
+            case 'print':
+                // Printing press sound simulation
+                oscillator.frequency.value = 100;
+                oscillator.type = 'sawtooth';
+                gainNode.gain.value = 0.1;
+                oscillator.start();
+                gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + 0.3);
+                oscillator.stop(audioContext.currentTime + 0.3);
+                break;
+        }
+    }
+    
+    // Sound toggle button
+    if (soundToggle) {
+        soundToggle.addEventListener('click', () => {
+            initAudio();
+            isMuted = !isMuted;
+            soundToggle.classList.toggle('muted', isMuted);
+            soundToggle.querySelector('.sound-toggle__icon').textContent = isMuted ? '🔇' : '🔊';
+            
+            if (!isMuted) {
+                playSound('click');
+            }
+        });
+    }
+    
+    // Add sounds to interactive elements
+    const cards = document.querySelectorAll('.card, .ai-tool-card');
+    cards.forEach(card => {
+        card.addEventListener('mouseenter', () => {
+            playSound('hover');
+        });
+    });
+    
+    const buttons = document.querySelectorAll('.btn, .fire-designer-btn, .mockup-generator__generate');
+    buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            playSound('click');
+        });
+    });
+    
+    // Print sound for primary buttons
+    const printButtons = document.querySelectorAll('.btn--primary');
+    printButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            playSound('print');
+        });
+    });
+}
+
+/**
+ * ========================================
+ * 7. Cursor Lens (Inverted Spot Effect)
+ * ========================================
+ */
+function initCursorLens() {
+    const cursorLens = document.getElementById('cursorLens');
+    if (!cursorLens) return;
+    
+    // Check if device has hover capability
+    if (window.matchMedia('(hover: none)').matches) {
+        return;
+    }
+    
+    let isVisible = false;
+    
+    document.addEventListener('mousemove', (e) => {
+        if (!isVisible) {
+            cursorLens.classList.add('active');
+            isVisible = true;
+        }
+        
+        cursorLens.style.left = e.clientX + 'px';
+        cursorLens.style.top = e.clientY + 'px';
+    });
+    
+    // Hover effect on links - enlarge cursor lens
+    const interactiveElements = document.querySelectorAll('a, button, .card, .ai-tool-card, .nav__link, .mockup-type-btn, .slot-machine__spin-btn');
+    
+    interactiveElements.forEach(el => {
+        el.addEventListener('mouseenter', () => {
+            cursorLens.classList.add('hover');
+        });
+        
+        el.addEventListener('mouseleave', () => {
+            cursorLens.classList.remove('hover');
+        });
+    });
+    
+    // Hide cursor lens when leaving window
+    document.addEventListener('mouseleave', () => {
+        cursorLens.classList.remove('active');
+        isVisible = false;
+    });
+}
+
+/**
+ * ========================================
+ * 8. Slot Machine (Prompt Generator)
+ * ========================================
+ */
+function initSlotMachine() {
+    const spinBtn = document.getElementById('spinBtn');
+    if (!spinBtn) return;
+    
+    // Arrays for slot machine
+    const styles = ['Минимализм', 'Ретро', 'Гранж', '3D', 'Киберпанк', 'Винтаж'];
+    const products = ['Лого', 'Баннер', 'Мерч', 'Постер', 'Визитка', 'Упаковка'];
+    const colors = ['Пастель', 'ЧБ', 'Кислотный', 'Золото', 'Неон', 'Минимал'];
+    
+    const reel1 = document.getElementById('reel1');
+    const reel2 = document.getElementById('reel2');
+    const reel3 = document.getElementById('reel3');
+    
+    let isSpinning = false;
+    
+    spinBtn.addEventListener('click', () => {
+        if (isSpinning) return;
+        isSpinning = true;
+        spinBtn.disabled = true;
+        
+        // Start spinning animation
+        reel1.classList.add('spinning');
+        reel2.classList.add('spinning');
+        reel3.classList.add('spinning');
+        
+        // Spin each reel with delay
+        spinReel(reel1, styles, 0);
+        spinReel(reel2, products, 500);
+        spinReel(reel3, colors, 1000);
+        
+        // Stop after 2 seconds
+        setTimeout(() => {
+            reel1.classList.remove('spinning');
+        }, 1500);
+        
+        setTimeout(() => {
+            reel2.classList.remove('spinning');
+        }, 2000);
+        
+        setTimeout(() => {
+            reel3.classList.remove('spinning');
+            isSpinning = false;
+            spinBtn.disabled = false;
+        }, 2500);
+    });
+    
+    function spinReel(reel, values, delay) {
+        const valueEl = reel.querySelector('.slot-reel__value');
+        
+        // Rapidly change values during spin
+        const spinInterval = setInterval(() => {
+            const randomIndex = Math.floor(Math.random() * values.length);
+            valueEl.textContent = values[randomIndex];
+        }, 100);
+        
+        // Stop spinning and set final value
+        setTimeout(() => {
+            clearInterval(spinInterval);
+            const finalIndex = Math.floor(Math.random() * values.length);
+            valueEl.textContent = values[finalIndex];
+        }, delay + 1000);
+    }
+}
+
+/**
+ * ========================================
+ * 9. Magnetic Buttons Effect
+ * ========================================
+ */
+function initMagneticButtons() {
+    const magneticElements = document.querySelectorAll('.btn, .nav__link, .card, .ai-tool-card, .mockup-type-btn, .slot-machine__spin-btn');
+    
+    magneticElements.forEach(el => {
+        el.addEventListener('mousemove', (e) => {
+            const rect = el.getBoundingClientRect();
+            const x = e.clientX - rect.left - rect.width / 2;
+            const y = e.clientY - rect.top - rect.height / 2;
+            
+            // Move element towards cursor (limited range)
+            const moveX = x * 0.15;
+            const moveY = y * 0.15;
+            
+            el.style.transform = `translate(${moveX}px, ${moveY}px)`;
+        });
+        
+        el.addEventListener('mouseleave', () => {
+            // Return to original position
+            el.style.transform = '';
+        });
+    });
+}
+
+/**
+ * ========================================
+ * 12. AI Scanner (Smart Preflight Checker)
+ * ========================================
+ */
+function initAiScanner() {
+    // Main section scanner
+    const scanBtn = document.getElementById('scanBtn');
+    const scannerLine = document.getElementById('scannerLine');
+    const checklist = document.getElementById('checklist');
+    const scanResult = document.getElementById('scanResult');
+    
+    if (!scanBtn) return;
+    
+    let isScanning = false;
+    let isFixed = false;
+    
+    scanBtn.addEventListener('click', () => {
+        if (isScanning) return;
+        
+        if (!isScanning && !isFixed) {
+            // Phase 1: Scanning
+            startScanning();
+        } else if (isScanning && !isFixed) {
+            // Phase 2: Fix with AI
+            fixErrors();
+        } else {
+            // Reset
+            resetScanner();
+        }
+    });
+    
+    function startScanning() {
+        isScanning = true;
+        
+        // Start scanner line animation
+        scannerLine.classList.add('scanning');
+        scanBtn.textContent = t('scanner.scanning');
+        scanBtn.disabled = true;
+        
+        // Simulate scanning - show errors after delay
+        setTimeout(() => {
+            showErrors();
+        }, 2000);
+    }
+    
+    function showErrors() {
+        scannerLine.classList.remove('scanning');
+        
+        // Update checklist items to show errors
+        const items = checklist.querySelectorAll('.checklist__item');
+        
+        // Resolution error
+        const resolutionItem = checklist.querySelector('[data-check="resolution"]');
+        if (resolutionItem) {
+            resolutionItem.classList.add('error');
+            resolutionItem.querySelector('.checklist__icon').textContent = '❌';
+            resolutionItem.querySelector('.checklist__text').textContent = t('scanner.errorResolution');
+        }
+        
+        // Color error
+        const colorItem = checklist.querySelector('[data-check="color"]');
+        if (colorItem) {
+            colorItem.classList.add('error');
+            colorItem.querySelector('.checklist__icon').textContent = '❌';
+            colorItem.querySelector('.checklist__text').textContent = t('scanner.errorColor');
+        }
+        
+        // Bleed error
+        const bleedItem = checklist.querySelector('[data-check="bleed"]');
+        if (bleedItem) {
+            bleedItem.classList.add('error');
+            bleedItem.querySelector('.checklist__icon').textContent = '❌';
+            bleedItem.querySelector('.checklist__text').textContent = t('scanner.errorBleed');
+        }
+        
+        // Change button to Fix
+        scanBtn.disabled = false;
+        scanBtn.textContent = t('scanner.fixBtn');
+        
+        // Show error result
+        scanResult.textContent = '⚠️ ' + t('scanner.errorResolution');
+        scanResult.className = 'ai-scanner__result error';
+    }
+    
+    function fixErrors() {
+        scanBtn.textContent = t('scanner.fixing');
+        scanBtn.disabled = true;
+        
+        // Simulate AI fixing
+        setTimeout(() => {
+            // Update checklist items to show success
+            const resolutionItem = checklist.querySelector('[data-check="resolution"]');
+            if (resolutionItem) {
+                resolutionItem.classList.remove('error');
+                resolutionItem.classList.add('success');
+                resolutionItem.querySelector('.checklist__icon').textContent = '✅';
+                resolutionItem.querySelector('.checklist__text').textContent = t('scanner.fixResolution');
+            }
+            
+            const colorItem = checklist.querySelector('[data-check="color"]');
+            if (colorItem) {
+                colorItem.classList.remove('error');
+                colorItem.classList.add('success');
+                colorItem.querySelector('.checklist__icon').textContent = '✅';
+                colorItem.querySelector('.checklist__text').textContent = t('scanner.fixColor');
+            }
+            
+            const bleedItem = checklist.querySelector('[data-check="bleed"]');
+            if (bleedItem) {
+                bleedItem.classList.remove('error');
+                bleedItem.classList.add('success');
+                bleedItem.querySelector('.checklist__icon').textContent = '✅';
+                bleedItem.querySelector('.checklist__text').textContent = t('scanner.fixBleed');
+            }
+            
+            // Show success result
+            scanResult.textContent = '✅ ' + t('scanner.ready');
+            scanResult.className = 'ai-scanner__result success';
+            
+            // Change button to reset
+            scanBtn.disabled = false;
+            scanBtn.textContent = '🔄 ' + t('scanner.scanBtn');
+            isFixed = true;
+        }, 1500);
+    }
+    
+    function resetScanner() {
+        isScanning = false;
+        isFixed = false;
+        
+        // Reset checklist
+        const items = checklist.querySelectorAll('.checklist__item');
+        items.forEach(item => {
+            item.classList.remove('error', 'success');
+            item.querySelector('.checklist__icon').textContent = '⏳';
+        });
+        
+        // Reset resolution text
+        const resolutionItem = checklist.querySelector('[data-check="resolution"]');
+        if (resolutionItem) {
+            resolutionItem.querySelector('.checklist__text').textContent = t('scanner.check1');
+        }
+        
+        const colorItem = checklist.querySelector('[data-check="color"]');
+        if (colorItem) {
+            colorItem.querySelector('.checklist__text').textContent = t('scanner.check2');
+        }
+        
+        const bleedItem = checklist.querySelector('[data-check="bleed"]');
+        if (bleedItem) {
+            bleedItem.querySelector('.checklist__text').textContent = t('scanner.check3');
+        }
+        
+        // Reset result
+        scanResult.className = 'ai-scanner__result';
+        scanResult.textContent = '';
+        
+        // Reset button
+        scanBtn.textContent = t('scanner.scanBtn');
+    }
+    
+    // Modal scanner functionality
+    const modalScannerBtns = document.querySelectorAll('.modal-scanner__btn');
+    
+    modalScannerBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            const modalScanner = btn.closest('.modal-scanner');
+            if (!modalScanner) return;
+            
+            const modalLine = modalScanner.querySelector('.modal-scanner__line');
+            const modalChecks = modalScanner.querySelectorAll('.modal-check-item');
+            
+            // Start scanning
+            modalLine.classList.add('scanning');
+            btn.disabled = true;
+            btn.textContent = t('scanner.scanning');
+            
+            setTimeout(() => {
+                modalLine.classList.remove('scanning');
+                
+                // Show errors
+                modalChecks.forEach(item => {
+                    item.classList.add('error');
+                    item.querySelector('.modal-check-item__icon').textContent = '❌';
+                });
+                
+                // Change to fix button
+                btn.disabled = false;
+                btn.textContent = t('scanner.fixBtn');
+                
+                // Change click handler
+                btn.onclick = () => {
+                    btn.textContent = t('scanner.fixing');
+                    btn.disabled = true;
+                    
+                    setTimeout(() => {
+                        // Show success
+                        modalChecks.forEach(item => {
+                            item.classList.remove('error');
+                            item.classList.add('success');
+                            item.querySelector('.modal-check-item__icon').textContent = '✅';
+                        });
+                        
+                        btn.disabled = false;
+                        btn.textContent = '✅ ' + t('scanner.ready');
+                    }, 1500);
+                };
+            }, 2000);
+        });
+    });
 }
