@@ -284,82 +284,6 @@
         </div>
     </section>
 
-    <!-- Mockup Generator Section -->
-    <section id="mockup-generator" class="mockup-generator">
-        <div class="container">
-            <h2 class="section-title"><span data-i18n="mockup.title1">ИИ-Визуализатор</span> <span class="accent" data-i18n="mockup.title2">Тиража</span></h2>
-            <p class="section-subtitle" data-i18n="mockup.subtitle">Примерите ваш дизайн на реальный продукт</p>
-            
-            <div class="mockup-generator__container">
-                <!-- Product Type Selector -->
-                <div class="mockup-generator__types">
-                    <button class="mockup-type-btn active" data-type="book">
-                        <span class="mockup-type-btn__icon">📚</span>
-                        <span class="mockup-type-btn__label" data-i18n="mockup.book">Книга</span>
-                    </button>
-                    <button class="mockup-type-btn" data-type="package">
-                        <span class="mockup-type-btn__icon">📦</span>
-                        <span class="mockup-type-btn__label" data-i18n="mockup.package">Упаковка</span>
-                    </button>
-                    <button class="mockup-type-btn" data-type="banner">
-                        <span class="mockup-type-btn__icon">🖼️</span>
-                        <span class="mockup-type-btn__label" data-i18n="mockup.banner">Баннер</span>
-                    </button>
-                </div>
-                
-                <!-- 3D Preview Area -->
-                <div class="mockup-generator__preview">
-                    <div class="mockup-3d" id="mockup3D">
-                        <div class="mockup-3d__inner">
-                            <div class="mockup-3d__face mockup-3d__face--front">
-                                <div class="mockup-3d__design" id="mockupDesign">
-                                    <div class="mockup-3d__placeholder">
-                                        <span data-i18n="mockup.uploadHint">Загрузите дизайн или сгенерируйте ИИ</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="mockup-3d__face mockup-3d__face--spine"></div>
-                            <div class="mockup-3d__face mockup-3d__face--back"></div>
-                        </div>
-                        <div class="mockup-3d__gloss"></div>
-                    </div>
-                    
-                    <!-- AI Progress Bar -->
-                    <div class="mockup-generator__progress" id="mockupProgress">
-                        <div class="mockup-progress__bar">
-                            <div class="mockup-progress__fill" id="progressFill"></div>
-                        </div>
-                        <div class="mockup-progress__status" id="progressStatus" data-i18n="mockup.ready">Готов к генерации</div>
-                    </div>
-                </div>
-                
-                <!-- Controls -->
-                <div class="mockup-generator__controls">
-                    <div class="mockup-upload">
-                        <label class="mockup-upload__label" for="designUpload">
-                            <span class="mockup-upload__icon">📁</span>
-                            <span data-i18n="mockup.upload">Загрузить файл</span>
-                        </label>
-                        <input type="file" id="designUpload" accept="image/*" hidden>
-                    </div>
-                    
-                    <button class="btn btn--primary mockup-generator__generate" id="generateBtn">
-                        <span class="mockup-generator__generate-icon">✨</span>
-                        <span data-i18n="mockup.generate">Сгенерировать ИИ-дизайн</span>
-                    </button>
-                </div>
-                
-                <!-- AI Generated Designs Gallery -->
-                <div class="mockup-generator__gallery" id="mockupGallery">
-                    <h4 data-i18n="mockup.gallery">ИИ-варианты дизайна:</h4>
-                    <div class="mockup-gallery__grid" id="galleryGrid">
-                        <!-- Generated designs will appear here -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
     <!-- Future Section -->
     <section id="future" class="future">
         <div class="container">
@@ -730,6 +654,8 @@
                     <li><a href="#problem" data-i18n="nav.problem">Проблема</a></li>
                     <li><a href="#solutions" data-i18n="nav.solutions">Решения</a></li>
                     <li><a href="#future" data-i18n="nav.future">Будущее</a></li>
+                    <li><a href="#ai-tools">ИИ-Инструменты</a></li>
+                    <li><a href="#prompt-generator">Слот-машина</a></li>
                 </ul>
             </div>
             <div class="footer__social">

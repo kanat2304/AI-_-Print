@@ -981,15 +981,12 @@ document.addEventListener('DOMContentLoaded', () => {
     initCalculator();
     initCMYKShift();
     initGlitchText(); // 2. Glitch Text
-    initConceptGenerator(); // 4. Concept Generator
-    initMockupGenerator(); // 5. Mockup Generator
     initCustomCursor(); // 6. Custom Cursor
     initCursorLens(); // 7. Cursor Lens (Inverted Spot)
     initSlotMachine(); // 8. Slot Machine (Prompt Generator)
     initMagneticButtons(); // 9. Magnetic Buttons
     initCMYKParallax(); // 10. CMYK Scroll Parallax
     initSoundEffects(); // 11. Sound Effects
-    initAiScanner(); // 12. AI Scanner (Smart Preflight)
 });
 
 /**
@@ -1705,9 +1702,12 @@ function formatPrompt(text) {
 /**
  * ========================================
  * 4. Concept Generator (Slot Machine for Ideas)
+ * REMOVED - Section was deleted from HTML
  * ========================================
  */
 function initConceptGenerator() {
+    // Function removed - concept-generator section no longer exists in HTML
+    return;
     const generateBtn = document.getElementById('generateBtn');
     if (!generateBtn) return;
     
@@ -2315,11 +2315,8 @@ function initAiScanner() {
         if (isScanning) return;
         
         if (!isScanning && !isFixed) {
-            // Phase 1: Scanning
+            // Phase 1: Scanning - directly show success
             startScanning();
-        } else if (isScanning && !isFixed) {
-            // Phase 2: Fix with AI
-            fixErrors();
         } else {
             // Reset
             resetScanner();
@@ -2334,10 +2331,50 @@ function initAiScanner() {
         scanBtn.textContent = t('scanner.scanning');
         scanBtn.disabled = true;
         
-        // Simulate scanning - show errors after delay
+        // Simulate scanning - show success after delay
         setTimeout(() => {
-            showErrors();
+            showSuccess();
         }, 2000);
+    }
+    
+    function showSuccess() {
+        scannerLine.classList.remove('scanning');
+        
+        // Update checklist items to show success
+        const items = checklist.querySelectorAll('.checklist__item');
+        
+        // Resolution success
+        const resolutionItem = checklist.querySelector('[data-check="resolution"]');
+        if (resolutionItem) {
+            resolutionItem.classList.add('success');
+            resolutionItem.querySelector('.checklist__icon').textContent = '✅';
+            resolutionItem.querySelector('.checklist__text').textContent = t('scanner.fixResolution');
+        }
+        
+        // Color success
+        const colorItem = checklist.querySelector('[data-check="color"]');
+        if (colorItem) {
+            colorItem.classList.add('success');
+            colorItem.querySelector('.checklist__icon').textContent = '✅';
+            colorItem.querySelector('.checklist__text').textContent = t('scanner.fixColor');
+        }
+        
+        // Bleed success
+        const bleedItem = checklist.querySelector('[data-check="bleed"]');
+        if (bleedItem) {
+            bleedItem.classList.add('success');
+            bleedItem.querySelector('.checklist__icon').textContent = '✅';
+            bleedItem.querySelector('.checklist__text').textContent = t('scanner.fixBleed');
+        }
+        
+        // Show success result
+        scanResult.textContent = '✅ ' + t('scanner.ready');
+        scanResult.className = 'ai-scanner__result success';
+        
+        // Change button to reset
+        scanBtn.disabled = false;
+        scanBtn.textContent = '🔄 ' + t('scanner.scanBtn');
+        isFixed = true;
     }
     
     function showErrors() {
