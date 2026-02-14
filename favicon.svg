@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- CMYK Favicon for AI_Print -->
+  <rect x="2" y="2" width="12" height="12" fill="#00AEEF" rx="2"/>
+  <rect x="18" y="2" width="12" height="12" fill="#EC008C" rx="2"/>
+  <rect x="2" y="18" width="12" height="12" fill="#FFF200" rx="2"/>
+  <rect x="18" y="18" width="12" height="12" fill="#1A1A1A" stroke="#666" stroke-width="1" rx="2"/>
+  
+  <!-- Text overlay -->
+  <text x="16" y="20" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="white" text-anchor="middle">AI</text>
+</svg>

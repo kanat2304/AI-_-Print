@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI_Print - Этика ИИ в Полиграфии</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- CMYK Reveal Overlay (Printing Effect) -->
+    <div class="cmyk-reveal" id="cmykReveal">
+        <div class="cmyk-reveal__paper"></div>
+        <div class="cmyk-reveal__layer cmyk-reveal__layer--cyan">
+            <div class="cmyk-reveal__content">AI_Print</div>
+        </div>
+        <div class="cmyk-reveal__layer cmyk-reveal__layer--magenta">
+            <div class="cmyk-reveal__content">AI_Print</div>
+        </div>
+        <div class="cmyk-reveal__layer cmyk-reveal__layer--yellow">
+            <div class="cmyk-reveal__content">AI_Print</div>
+        </div>
+        <div class="cmyk-reveal__layer cmyk-reveal__layer--black">
+            <div class="cmyk-reveal__content">AI_Print</div>
+        </div>
+        <div class="cmyk-reveal__status">
+            <span class="cmyk-reveal__text" data-i18n="cmyk.printing">Печать...</span>
+            <div class="cmyk-reveal__progress"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header__container">
+            <a href="#" class="logo">
+                <span class="logo__cyan">AI</span><span class="logo__magenta">_</span><span class="logo__yellow">Print</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#hero" class="nav__link" data-i18n="nav.home">Главная</a></li>
+                    <li><a href="#problem" class="nav__link" data-i18n="nav.problem">Проблема</a></li>
+                    <li><a href="#solutions" class="nav__link" data-i18n="nav.solutions">Решения</a></li>
+                    <li><a href="#future" class="nav__link" data-i18n="nav.future">Будущее</a></li>
+                    <li><a href="#ai-tools" class="nav__link" data-i18n="nav.tools">ИИ-Инструменты</a></li>
+                </ul>
+            </nav>
+            <!-- Language Switcher -->
+            <div class="lang-switcher">
+                <button class="lang-switcher__btn" data-lang="en">EN</button>
+                <button class="lang-switcher__btn active" data-lang="ru">RU</button>
+                <button class="lang-switcher__btn" data-lang="kz">KZ</button>
+            </div>
+            <button class="menu-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    <span class="hero__title-line" data-i18n="hero.title1">Этика</span>
+                    <span class="hero__title-line hero__title-line--accent" data-i18n="hero.title2">Искусственного</span>
+                    <span class="hero__title-line" data-i18n="hero.title3">Интеллекта</span>
+                </h1>
+                <p class="hero__subtitle" data-i18n="hero.subtitle">
+                    Как сбалансировать эффективность ИИ и человеческие ценности в полиграфии?
+                </p>
+                <p class="hero__description" data-i18n="hero.description">
+                    Технологии опережают законодательство и мораль. Узнайте, как будущее полиграфии выглядит сквозь призму этики и искусственного интеллекта.
+                </p>
+                <a href="#problem" class="btn btn--primary" data-i18n="hero.cta">Узнать больше</a>
+            </div>
+            <div class="hero__visual">
+                <div class="hero__cmyk">
+                    <div class="hero__color hero__color--cyan"></div>
+                    <div class="hero__color hero__color--magenta"></div>
+                    <div class="hero__color hero__color--yellow"></div>
+                    <div class="hero__color hero__color--black"></div>
+                </div>
+            </div>
+        </div>
+        <div class="hero__scroll-indicator">
+            <span data-i18n="hero.scroll">Листайте вниз</span>
+            <div class="hero__scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section id="comparison" class="comparison">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="comparison.title1">Человек</span> vs <span class="accent" data-i18n="comparison.title2">ИИ</span></h2>
+            <p class="section-subtitle" data-i18n="comparison.subtitle">Потяните ползунок, чтобы сравнить результаты</p>
+            
+            <div class="comparison__slider-container" id="comparisonContainer" tabindex="0" role="slider" aria-label="Сравнение работы человека и ИИ" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+                <div class="comparison__wrapper">
+                    <!-- Human work (left side) -->
+                    <div class="comparison__image comparison__image--human">
+                        <div class="comparison__placeholder comparison__placeholder--human">
+                            <div class="comparison__icon">Human</div>
+                            <h3 data-i18n="comparison.humanTitle">Работа человека</h3>
+                            <ul>
+                                <li data-i18n="comparison.human1">Уникальный стиль</li>
+                                <li data-i18n="comparison.human2">Эмоциональная глубина</li>
+                                <li data-i18n="comparison.human3">Авторское право</li>
+                                <li data-i18n="comparison.human4">Время: 40 часов</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <!-- AI work (right side) -->
+                    <div class="comparison__image comparison__image--ai">
+                        <div class="comparison__placeholder comparison__placeholder--ai">
+                            <div class="comparison__icon">AI</div>
+                            <h3 data-i18n="comparison.aiTitle">Работа ИИ</h3>
+                            <ul>
+                                <li data-i18n="comparison.ai1">Быстрая генерация</li>
+                                <li data-i18n="comparison.ai2">Бесконечные вариации</li>
+                                <li data-i18n="comparison.ai3">Вопросы авторства</li>
+                                <li data-i18n="comparison.ai4">Время: 5 минут</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <input type="range" min="0" max="100" value="50" class="comparison__slider" id="comparisonSlider">
+                <div class="comparison__handle"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section id="problem" class="problems">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="problems.title1">Этические</span> <span class="accent" data-i18n="problems.title2">Проблемы</span></h2>
+            <p class="section-subtitle" data-i18n="problems.subtitle">Ключевые вопросы, требующие обсуждения</p>
+            
+            <div class="problems__grid">
+                <!-- Card 1: Copyright -->
+                <article class="card" data-modal="modal-copyright">
+                    <div class="card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 16v-4M12 8h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title" data-i18n="problems.card1.title">Авторское право</h3>
+                    <p class="card__text" data-i18n="problems.card1.text">
+                        Если обложку книги нарисовала нейросеть, кому принадлежат права? Издательству? Оператору промпта? Или никому?
+                    </p>
+                    <button class="card__btn" data-modal-target="modal-copyright" data-i18n="problems.readMore">Читать подробнее</button>
+                </article>
+
+                <!-- Card 2: Fakes -->
+                <article class="card" data-modal="modal-fakes">
+                    <div class="card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M12 8v4M12 16h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title" data-i18n="problems.card2.title">Достоверность</h3>
+                    <p class="card__text" data-i18n="problems.card2.text">
+                        ИИ может сгенерировать текст с ошибками или фотореалистичное изображение события, которого не было.
+                    </p>
+                    <button class="card__btn" data-modal-target="modal-fakes" data-i18n="problems.readMore">Читать подробнее</button>
+                </article>
+
+                <!-- Card 3: Jobs -->
+                <article class="card" data-modal="modal-jobs">
+                    <div class="card__icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                            <circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <h3 class="card__title" data-i18n="problems.card3.title">Рынок труда</h3>
+                    <p class="card__text" data-i18n="problems.card3.text">
+                        Кто под ударом? Иллюстраторы, цветокорректоры, верстальщики, корректоры текстов.
+                    </p>
+                    <button class="card__btn" data-modal-target="modal-jobs" data-i18n="problems.readMore">Читать подробнее</button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="solutions" class="solutions">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="solutions.title1">Возможные</span> <span class="accent" data-i18n="solutions.title2">Решения</span></h2>
+            <p class="section-subtitle" data-i18n="solutions.subtitle">Пути выхода из этических дилемм</p>
+            
+            <div class="solutions__content">
+                <div class="solutions__diagram">
+                    <div class="solutions__circle">
+                        <div class="solutions__center">
+                            <span data-i18n="solutions.balance">Баланс</span>
+                        </div>
+                        <div class="solutions__sector solutions__sector--1">
+                            <span data-i18n="solutions.law">Закон</span>
+                        </div>
+                        <div class="solutions__sector solutions__sector--2">
+                            <span data-i18n="solutions.ethics">Этика</span>
+                        </div>
+                        <div class="solutions__sector solutions__sector--3">
+                            <span data-i18n="solutions.tech">Технологии</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="solutions__list">
+                    <div class="solutions__item">
+                        <h3 data-i18n="solutions.item1.title">Переобучение (Reskilling)</h3>
+                        <p data-i18n="solutions.item1.text">Дизайнеры становятся арт-директорами нейросетей, а печатники — операторами цифровых экосистем.</p>
+                    </div>
+                    <div class="solutions__item">
+                        <h3 data-i18n="solutions.item2.title">Прозрачность источников</h3>
+                        <p data-i18n="solutions.item2.text">Обязательная маркировка контента, созданного с помощью ИИ.</p>
+                    </div>
+                    <div class="solutions__item">
+                        <h3 data-i18n="solutions.item3.title">Новое законодательство</h3>
+                        <p data-i18n="solutions.item3.text">Создание правовых рамок для регулирования авторских прав в эпоху ИИ.</p>
+                    </div>
+                    <div class="solutions__item">
+                        <h3 data-i18n="solutions.item4.title">Этические стандарты</h3>
+                        <p data-i18n="solutions.item4.text">Разработка кодексов этики для использования ИИ в полиграфии.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cost Calculator -->
+    <section id="calculator" class="calculator">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="calc.title1">Калькулятор</span> <span class="accent" data-i18n="calc.title2">Стоимости</span></h2>
+            <p class="section-subtitle" data-i18n="calc.subtitle">Сравните стоимость работы человека и ИИ</p>
+            
+            <div class="calculator__container">
+                <div class="calculator__controls">
+                    <div class="calculator__control">
+                        <label for="designCount" data-i18n="calc.designCount">Количество вариантов дизайна</label>
+                        <input type="range" id="designCount" min="1" max="50" value="10">
+                        <span class="calculator__value" id="designCountValue">10</span>
+                    </div>
+                    
+                    <div class="calculator__control">
+                        <label for="urgency" data-i18n="calc.urgency">Срочность (дни)</label>
+                        <input type="range" id="urgency" min="1" max="30" value="7">
+                        <span class="calculator__value" id="urgencyValue">7</span>
+                    </div>
+                    
+                    <div class="calculator__control">
+                        <label for="circulation" data-i18n="calc.circulation">Тираж (экземпляров)</label>
+                        <input type="range" id="circulation" min="100" max="10000" value="1000" step="100">
+                        <span class="calculator__value" id="circulationValue">1000</span>
+                    </div>
+                </div>
+                
+                <div class="calculator__results">
+                    <div class="calculator__column calculator__column--human">
+                        <h3 class="calculator__column-title">
+                            <span class="calculator__icon">Human</span>
+                            <span data-i18n="calc.humanWork">Работа Человека</span>
+                        </h3>
+                        <div class="calculator__price">
+                            <span class="calculator__currency">RUB</span>
+                            <span class="calculator__amount" id="humanPrice">150,000</span>
+                        </div>
+                        <ul class="calculator__breakdown">
+                            <li><span data-i18n="calc.design">Дизайн</span>: <span id="humanDesign">100,000</span></li>
+                            <li><span data-i18n="calc.urgencyLabel">Срочность</span>: <span id="humanUrgency">30,000</span></li>
+                            <li><span data-i18n="calc.prep">Подготовка</span>: <span id="humanPrep">20,000</span></li>
+                        </ul>
+                        <p class="calculator__note" data-i18n="calc.marketPrice">Средняя стоимость на рынке</p>
+                    </div>
+                    
+                    <div class="calculator__divider">
+                        <span>VS</span>
+                    </div>
+                    
+                    <div class="calculator__column calculator__column--ai">
+                        <h3 class="calculator__column-title">
+                            <span class="calculator__icon">AI</span>
+                            <span data-i18n="calc.aiWork">Работа ИИ</span>
+                        </h3>
+                        <div class="calculator__price">
+                            <span class="calculator__currency">RUB</span>
+                            <span class="calculator__amount" id="aiPrice">5,000</span>
+                        </div>
+                        <ul class="calculator__breakdown">
+                            <li><span data-i18n="calc.generation">Генерация</span>: <span id="aiDesign">2,000</span></li>
+                            <li><span data-i18n="calc.prep">Подготовка</span>: <span id="aiPrep">2,000</span></li>
+                            <li><span data-i18n="calc.correction">Корректировка</span>: <span id="aiCorrection">1,000</span></li>
+                        </ul>
+                        <p class="calculator__note calculator__note--warning" data-i18n="calc.ethicsQuestion">Но вопросы этики?</p>
+                    </div>
+                </div>
+                
+                <div class="calculator__savings">
+                    <p><span data-i18n="calc.savings">Экономия</span>: <span id="savings">145,000 RUB</span></p>
+                    <small data-i18n="calc.ethicsPrice">Но какова цена этики?</small>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ethical Code Generator -->
+    <section id="ethics" class="ethics">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="ethics.title1">Этический</span> <span class="accent" data-i18n="ethics.title2">Кодекс</span></h2>
+            <p class="section-subtitle" data-i18n="ethics.subtitle">Прими обязательства по этичному использованию ИИ</p>
+            
+            <div class="ethics__container">
+                <form class="ethics__form" id="ethicsForm">
+                    <div class="ethics__name-input">
+                        <label for="userName" data-i18n="ethics.yourName">Ваше имя</label>
+                        <input type="text" id="userName" placeholder="Иван Иванов" required>
+                        <span class="ethics__error" id="userNameError"></span>
+                    </div>
+                    
+                    <div class="ethics__checkboxes">
+                        <label class="ethics__checkbox">
+                            <input type="checkbox" name="pledge" value="mark" required>
+                            <span class="ethics__checkmark"></span>
+                            <span class="ethics__label" data-i18n="ethics.pledge1">Я буду указывать, что работа создана с помощью ИИ</span>
+                        </label>
+                        
+                        <label class="ethics__checkbox">
+                            <input type="checkbox" name="pledge" value="style" required>
+                            <span class="ethics__checkmark"></span>
+                            <span class="ethics__label" data-i18n="ethics.pledge2">Я не буду использовать стиль живых художников без разрешения</span>
+                        </label>
+                        
+                        <label class="ethics__checkbox">
+                            <input type="checkbox" name="pledge" value="facts" required>
+                            <span class="ethics__checkmark"></span>
+                            <span class="ethics__label" data-i18n="ethics.pledge3">Я буду проверять факты перед печатью</span>
+                        </label>
+                        
+                        <label class="ethics__checkbox">
+                            <input type="checkbox" name="pledge" value="credit" required>
+                            <span class="ethics__checkmark"></span>
+                            <span class="ethics__label" data-i18n="ethics.pledge4">Я буду уважать авторские права создателей</span>
+                        </label>
+                        
+                        <label class="ethics__checkbox">
+                            <input type="checkbox" name="pledge" value="transparency" required>
+                            <span class="ethics__checkmark"></span>
+                            <span class="ethics__label" data-i18n="ethics.pledge5">Я буду прозрачен в использовании ИИ-технологий</span>
+                        </label>
+                    </div>
+                    <span class="ethics__error" id="pledgeError"></span>
+                    
+                    <button type="submit" class="btn btn--primary ethics__submit" data-i18n="ethics.submit">
+                        Подписать Кодекс
+                    </button>
+                </form>
+                
+                <!-- Certificate -->
+                <div class="certificate" id="certificate">
+                    <div class="certificate__border">
+                        <div class="certificate__content">
+                            <div class="certificate__header">
+                                <div class="certificate__logo">
+                                    <span class="logo__cyan">AI</span><span class="logo__magenta">_</span><span class="logo__yellow">Print</span>
+                                </div>
+                                <h2 data-i18n="cert.title">СЕРТИФИКАТ</h2>
+                                <p data-i18n="cert.subtitle">Этичного использования ИИ</p>
+                            </div>
+                            
+                            <div class="certificate__body">
+                                <p data-i18n="cert.confirms"> настоящим подтверждает, что</p>
+                                <h3 class="certificate__name" id="certificateName"></h3>
+                                <p data-i18n="cert.pledge">принял на себя обязательства по этичному использованию искусственного интеллекта в полиграфической деятельности</p>
+                            </div>
+                            
+                            <div class="certificate__footer">
+                                <div class="certificate__date">
+                                    <span data-i18n="cert.date">Дата</span>: <span id="certificateDate"></span>
+                                </div>
+                                <div class="certificate__seal">
+                                    <div class="certificate__seal-inner">AI</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn--primary certificate__print" onclick="window.print()" data-i18n="cert.print">
+                        Распечатать Сертификат
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section id="future" class="future">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="future.title1">Будущее</span> <span class="accent" data-i18n="future.title2">Полиграфии</span></h2>
+            <p class="section-subtitle" data-i18n="future.subtitle">Как будет выглядеть типография через 5-10 лет</p>
+            
+            <div class="future__timeline">
+                <ul class="future__list">
+                    <li class="future__item">
+                        <div class="future__marker"></div>
+                        <div class="future__content">
+                            <h3 data-i18n="future.item1.title">Умная экономия</h3>
+                            <p class="future__text" data-typewriter="Алгоритмы рассчитывают раскладку на листе и расход краски. Экология: меньше вырубленных деревьев, меньше химии в сточных водах."></p>
+                        </div>
+                    </li>
+                    <li class="future__item">
+                        <div class="future__marker"></div>
+                        <div class="future__content">
+                            <h3 data-i18n="future.item2.title">Предиктивное обслуживание</h3>
+                            <p class="future__text" data-typewriter="ИИ 'слушает' станки и предсказывает поломку до её начала. Безопасность: меньше аварий и простоев."></p>
+                        </div>
+                    </li>
+                    <li class="future__item">
+                        <div class="future__marker"></div>
+                        <div class="future__content">
+                            <h3 data-i18n="future.item3.title">Гиперперсонализация</h3>
+                            <p class="future__text" data-typewriter="Каждый экземпляр каталога адаптирован под конкретного получателя. Приватность: вопрос, откуда типография берёт данные?"></p>
+                        </div>
+                    </li>
+                    <li class="future__item">
+                        <div class="future__marker"></div>
+                        <div class="future__content">
+                            <h3 data-i18n="future.item4.title">Умная упаковка</h3>
+                            <p class="future__text" data-typewriter="Упаковка с QR-кодами и AR-элементами, генерируемыми ИИ для каждого продукта индивидуально."></p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Glitch Text Demo Section -->
+            <div class="glitch-demo">
+                <h3 class="glitch-demo__title" data-i18n="glitch.title">Демонстрация «Галлюцинаций» ИИ</h3>
+                <p class="glitch-demo__text">
+                    <span data-i18n="glitch.text1">Внимательно читайте этот текст.</span> <span class="glitch-text" data-i18n="glitch.ai">Искусственный интеллект</span> <span data-i18n="glitch.text2">может иногда создавать</span> <span class="glitch-text" data-i18n="glitch.wrongData">неверные данные</span> <span data-i18n="glitch.text3">или искажать информацию.</span> 
+                    <span data-i18n="glitch.text4">Это напоминает нам о том, что</span> <span class="glitch-text" data-i18n="glitch.humanControl">человеческий контроль</span> 
+                    <span data-i18n="glitch.text5">необходим для проверки</span> <span class="glitch-text" data-i18n="glitch.truth">достоверности</span> <span data-i18n="glitch.text6">любой информации.</span> 
+                    <span data-i18n="glitch.text7">Нейросети обучаются на</span> <span class="glitch-text" data-i18n="glitch.bigData">больших данных</span>, <span data-i18n="glitch.text8">но не всегда могут отличить</span> <span class="glitch-text" data-i18n="glitch.fact">правду</span> <span data-i18n="glitch.text9">от вымысла.</span>
+                </p>
+                <p class="glitch-demo__hint" data-i18n="glitch.hint">
+                    💡 Наблюдайте за текстом - каждые 5-10 секунд случайные слова могут «заглючить»
+                </p>
+            </div>
+            
+            <div class="future__quote">
+                <blockquote>
+                    <p data-i18n="future.quote">«Будущее полиграфии не в борьбе человека против ИИ, а в конкуренции человека, использующего ИИ, с тем, кто его игнорирует.»</p>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prompt Revealer Section (AI Image X-Ray) -->
+    <section id="prompt-revealer" class="prompt-revealer-section">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="prompt.title1">Рентген</span> <span class="accent" data-i18n="prompt.title2">Изображения</span></h2>
+            <p class="section-subtitle" data-i18n="prompt.subtitle">Наводите на изображение, чтобы увидеть AI-промпт</p>
+            
+            <div class="prompt-revealer-grid">
+                <!-- Prompt Revealer 1 -->
+                <div class="prompt-revealer">
+                    <div class="prompt-revealer__image">
+                        <div class="prompt-revealer__placeholder" style="width: 100%; height: 250px; background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460); display: flex; align-items: center; justify-content: center;">
+                            <div style="text-align: center; color: var(--cyan);">
+                                <div style="font-size: 3rem; margin-bottom: 0.5rem;">🖨️</div>
+                                <div style="font-family: var(--font-mono); font-size: 0.9rem;" data-i18n="prompt.image1">Futuristic Print Shop</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prompt-revealer__prompt">
+                        <div class="prompt-revealer__label">AI Prompt</div>
+                        <div class="prompt-revealer__text">
+                            <span class="prompt-command">/imagine</span> <span class="prompt-param">prompt:</span> futuristic printing press with robotic arms, cyberpunk style, neon lighting, holographic paper, cinematic composition, octane render, 8k, ultra detailed <span class="prompt-value">--v5</span> <span class="prompt-value">--ar 16:9</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Prompt Revealer 2 -->
+                <div class="prompt-revealer">
+                    <div class="prompt-revealer__image">
+                        <div class="prompt-revealer__placeholder" style="width: 100%; height: 250px; background: linear-gradient(135deg, #2d132c, #801336, #c72c41); display: flex; align-items: center; justify-content: center;">
+                            <div style="text-align: center; color: var(--yellow);">
+                                <div style="font-size: 3rem; margin-bottom: 0.5rem;">📚</div>
+                                <div style="font-family: var(--font-mono); font-size: 0.9rem;" data-i18n="prompt.image2">Book Cover Design</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prompt-revealer__prompt">
+                        <div class="prompt-revealer__label">AI Prompt</div>
+                        <div class="prompt-revealer__text">
+                            <span class="prompt-command">/imagine</span> <span class="prompt-param">prompt:</span> editorial book cover illustration, abstract geometric shapes, CMYK color palette, minimalist design, professional typography, award winning design <span class="prompt-value">--v5</span> <span class="prompt-value">--ar 2:3</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Prompt Revealer 3 -->
+                <div class="prompt-revealer">
+                    <div class="prompt-revealer__image">
+                        <div class="prompt-revealer__placeholder" style="width: 100%; height: 250px; background: linear-gradient(135deg, #0a3d62, #1e5f74, #289672); display: flex; align-items: center; justify-content: center;">
+                            <div style="text-align: center; color: var(--magenta);">
+                                <div style="font-size: 3rem; margin-bottom: 0.5rem;">📦</div>
+                                <div style="font-family: var(--font-mono); font-size: 0.9rem;" data-i18n="prompt.image3">Package Design</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="prompt-revealer__prompt">
+                        <div class="prompt-revealer__label">AI Prompt</div>
+                        <div class="prompt-revealer__text">
+                            <span class="prompt-command">/imagine</span> <span class="prompt-param">prompt:</span> luxury product packaging design, holographic foil effects, premium materials, sustainable eco-friendly box, studio lighting, product photography style <span class="prompt-value">--v5</span> <span class="prompt-value">--ar 1:1</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fire Designer Section (Ethical Trigger) -->
+    <section id="fire-designer" class="fire-designer-section">
+        <div class="container">
+            <h2 class="section-title"><span data-i18n="fire.title1">Рынок</span> <span class="accent" data-i18n="fire.title2">Труда</span></h2>
+            <p class="section-subtitle" data-i18n="fire.subtitle">Что произойдёт, если заменить всех дизайнеров на ИИ?</p>
+            
+            <div class="fire-designer-content">
+                <div class="fire-designer-info">
+                    <h3 data-i18n="fire.stats">Статистика замены специалистов</h3>
+                    <ul class="fire-designer-stats">
+                        <li>
+                            <span class="stat-number">67%</span>
+                            <span class="stat-label" data-i18n="fire.stat1">Иллюстраторов под угрозой</span>
+                        </li>
+                        <li>
+                            <span class="stat-number">45%</span>
+                            <span class="stat-label" data-i18n="fire.stat2">Цветокорректоров может быть заменено</span>
+                        </li>
+                        <li>
+                            <span class="stat-number">30%</span>
+                            <span class="stat-label" data-i18n="fire.stat3">Верстальщиков под риском</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="fire-designer-action">
+                    <p class="fire-designer-warning" data-i18n="fire.warning">
+                        ⚠️ Внимание: Это демонстрация этической проблемы. Нажатие кнопки покажет, что произойдёт с продуктом без человеческого творчества.
+                    </p>
+                    <button class="fire-designer-btn">
+                        <span class="fire-designer-btn__icon">🤖</span>
+                        <span data-i18n="fire.btn">Активировать ИИ-оптимизацию и сэкономить 50% бюджета</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Optimization Overlay -->
+    <div class="ai-optimization-overlay"></div>
+
+    <!-- AI Photo Editors Section -->
+    <section id="ai-tools" class="ai-tools-section">
+        <div class="container">
+            <h2 class="section-title" data-i18n="aiTools.title">ИИ <span class="accent">Фотоинструменты</span></h2>
+            <p class="section-subtitle" data-i18n="aiTools.subtitle">Популярные нейросети для работы с изображениями</p>
+            
+            <div class="ai-tools-grid">
+                <!-- Midjourney -->
+                <article class="ai-tool-card">
+                    <div class="ai-tool-card__header">
+                        <div class="ai-tool-card__icon" style="background: linear-gradient(135deg, #5865F2, #EB459E);">
+                            <span>MJ</span>
+                        </div>
+                        <div class="ai-tool-card__info">
+                            <h3 class="ai-tool-card__name">Midjourney</h3>
+                            <span class="ai-tool-card__type" data-i18n="aiTools.types.generation">Генерация изображений</span>
+                        </div>
+                    </div>
+                    <p class="ai-tool-card__desc" data-i18n="aiTools.midjourney.desc">
+                        Мощная нейросеть для создания художественных изображений по текстовым описаниям. Идеальна для обложек книг, плакатов и рекламных материалов.
+                    </p>
+                    <div class="ai-tool-card__features">
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.midjourney.f1">Высокое качество</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.midjourney.f2">Стилизация</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.midjourney.f3">Вариации</span>
+                    </div>
+                    <div class="ai-tool-card__ethics">
+                        <span class="ai-tool-card__ethics-label" data-i18n="aiTools.ethicsWarning">Этические риски:</span>
+                        <ul class="ai-tool-card__ethics-list">
+                            <li data-i18n="aiTools.midjourney.risk1">Использование чужих работ для обучения</li>
+                            <li data-i18n="aiTools.midjourney.risk2">Вопросы авторства</li>
+                        </ul>
+                    </div>
+                    <a href="https://midjourney.com" target="_blank" class="ai-tool-card__link" data-i18n="aiTools.tryIt">Попробовать →</a>
+                </article>
+
+                <!-- DALL-E -->
+                <article class="ai-tool-card">
+                    <div class="ai-tool-card__header">
+                        <div class="ai-tool-card__icon" style="background: linear-gradient(135deg, #10a37f, #1a7f64);">
+                            <span>D·E</span>
+                        </div>
+                        <div class="ai-tool-card__info">
+                            <h3 class="ai-tool-card__name">DALL-E 3</h3>
+                            <span class="ai-tool-card__type" data-i18n="aiTools.types.generation">Генерация изображений</span>
+                        </div>
+                    </div>
+                    <p class="ai-tool-card__desc" data-i18n="aiTools.dalle.desc">
+                        Нейросеть от OpenAI для создания реалистичных и художественных изображений. Интегрируется с ChatGPT для улучшения промптов.
+                    </p>
+                    <div class="ai-tool-card__features">
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.dalle.f1">Реализм</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.dalle.f2">Текст в изображении</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.dalle.f3">Редактирование</span>
+                    </div>
+                    <div class="ai-tool-card__ethics">
+                        <span class="ai-tool-card__ethics-label" data-i18n="aiTools.ethicsWarning">Этические риски:</span>
+                        <ul class="ai-tool-card__ethics-list">
+                            <li data-i18n="aiTools.dalle.risk1">Генерация фейков</li>
+                            <li data-i18n="aiTools.dalle.risk2">Предвзятость в данных</li>
+                        </ul>
+                    </div>
+                    <a href="https://openai.com/dall-e-3" target="_blank" class="ai-tool-card__link" data-i18n="aiTools.tryIt">Попробовать →</a>
+                </article>
+
+                <!-- Stable Diffusion -->
+                <article class="ai-tool-card">
+                    <div class="ai-tool-card__header">
+                        <div class="ai-tool-card__icon" style="background: linear-gradient(135deg, #ff6b35, #f7931e);">
+                            <span>SD</span>
+                        </div>
+                        <div class="ai-tool-card__info">
+                            <h3 class="ai-tool-card__name">Stable Diffusion</h3>
+                            <span class="ai-tool-card__type" data-i18n="aiTools.types.generation">Генерация изображений</span>
+                        </div>
+                    </div>
+                    <p class="ai-tool-card__desc" data-i18n="aiTools.sd.desc">
+                        Открытая нейросеть с возможностью локальной установки. Поддерживает много моделей и настроек для полного контроля результата.
+                    </p>
+                    <div class="ai-tool-card__features">
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.sd.f1">Open Source</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.sd.f2">Локально</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.sd.f3">ControlNet</span>
+                    </div>
+                    <div class="ai-tool-card__ethics">
+                        <span class="ai-tool-card__ethics-label" data-i18n="aiTools.ethicsWarning">Этические риски:</span>
+                        <ul class="ai-tool-card__ethics-list">
+                            <li data-i18n="aiTools.sd.risk1">Deepfake возможности</li>
+                            <li data-i18n="aiTools.sd.risk2">NSFW контент</li>
+                        </ul>
+                    </div>
+                    <a href="https://stability.ai" target="_blank" class="ai-tool-card__link" data-i18n="aiTools.tryIt">Попробовать →</a>
+                </article>
+
+                <!-- Adobe Firefly -->
+                <article class="ai-tool-card">
+                    <div class="ai-tool-card__header">
+                        <div class="ai-tool-card__icon" style="background: linear-gradient(135deg, #ff0000, #ff6600);">
+                            <span>🔥</span>
+                        </div>
+                        <div class="ai-tool-card__info">
+                            <h3 class="ai-tool-card__name">Adobe Firefly</h3>
+                            <span class="ai-tool-card__type" data-i18n="aiTools.types.editing">Редактирование</span>
+                        </div>
+                    </div>
+                    <p class="ai-tool-card__desc" data-i18n="aiTools.firefly.desc">
+                        Этичная нейросеть от Adobe, обученная только на лицензионных изображениях. Интеграция с Photoshop и другими продуктами Adobe.
+                    </p>
+                    <div class="ai-tool-card__features">
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.firefly.f1">Этично</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.firefly.f2">Генеративное заполнение</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.firefly.f3">Расширение</span>
+                    </div>
+                    <div class="ai-tool-card__ethics ai-tool-card__ethics--safe">
+                        <span class="ai-tool-card__ethics-label" data-i18n="aiTools.ethicsSafe">Этически безопасно:</span>
+                        <ul class="ai-tool-card__ethics-list">
+                            <li data-i18n="aiTools.firefly.safe1">Только лицензионные данные</li>
+                            <li data-i18n="aiTools.firefly.safe2">Компенсация авторам</li>
+                        </ul>
+                    </div>
+                    <a href="https://firefly.adobe.com" target="_blank" class="ai-tool-card__link" data-i18n="aiTools.tryIt">Попробовать →</a>
+                </article>
+
+                <!-- Remove.bg -->
+                <article class="ai-tool-card">
+                    <div class="ai-tool-card__header">
+                        <div class="ai-tool-card__icon" style="background: linear-gradient(135deg, #00c4cc, #7b2ff7);">
+                            <span>BG</span>
+                        </div>
+                        <div class="ai-tool-card__info">
+                            <h3 class="ai-tool-card__name">Remove.bg</h3>
+                            <span class="ai-tool-card__type" data-i18n="aiTools.types.background">Удаление фона</span>
+                        </div>
+                    </div>
+                    <p class="ai-tool-card__desc" data-i18n="aiTools.removebg.desc">
+                        Автоматическое удаление фона с изображений. Быстрая обработка для подготовки фото для печати и веб.
+                    </p>
+                    <div class="ai-tool-card__features">
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.removebg.f1">Быстро</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.removebg.f2">API</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.removebg.f3">HD качество</span>
+                    </div>
+                    <div class="ai-tool-card__ethics">
+                        <span class="ai-tool-card__ethics-label" data-i18n="aiTools.ethicsWarning">Этические риски:</span>
+                        <ul class="ai-tool-card__ethics-list">
+                            <li data-i18n="aiTools.removebg.risk1">Приватность данных</li>
+                            <li data-i18n="aiTools.removebg.risk2">Зависимость от сервиса</li>
+                        </ul>
+                    </div>
+                    <a href="https://remove.bg" target="_blank" class="ai-tool-card__link" data-i18n="aiTools.tryIt">Попробовать →</a>
+                </article>
+
+                <!-- Topaz -->
+                <article class="ai-tool-card">
+                    <div class="ai-tool-card__header">
+                        <div class="ai-tool-card__icon" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+                            <span>TZ</span>
+                        </div>
+                        <div class="ai-tool-card__info">
+                            <h3 class="ai-tool-card__name">Topaz Gigapixel</h3>
+                            <span class="ai-tool-card__type" data-i18n="aiTools.types.upscaling">Увеличение</span>
+                        </div>
+                    </div>
+                    <p class="ai-tool-card__desc" data-i18n="aiTools.topaz.desc">
+                        Нейросеть для увеличения изображений без потери качества. Идеально для подготовки низкоразрешённых фото к печати.
+                    </p>
+                    <div class="ai-tool-card__features">
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.topaz.f1">До 600%</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.topaz.f2">Sharpening</span>
+                        <span class="ai-tool-card__feature" data-i18n="aiTools.topaz.f3">Denoise</span>
+                    </div>
+                    <div class="ai-tool-card__ethics">
+                        <span class="ai-tool-card__ethics-label" data-i18n="aiTools.ethicsWarning">Этические риски:</span>
+                        <ul class="ai-tool-card__ethics-list">
+                            <li data-i18n="aiTools.topaz.risk1">Использование ресурсов</li>
+                            <li data-i18n="aiTools.topaz.risk2">Цена</li>
+                        </ul>
+                    </div>
+                    <a href="https://topazlabs.com/gigapixel" target="_blank" class="ai-tool-card__link" data-i18n="aiTools.tryIt">Попробовать →</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <a href="#" class="logo">
+                    <span class="logo__cyan">AI</span><span class="logo__magenta">_</span><span class="logo__yellow">Print</span>
+                </a>
+                <p class="footer__tagline" data-i18n="footer.tagline">Этика ИИ в полиграфии</p>
+            </div>
+            <div class="footer__links">
+                <h4 data-i18n="footer.sections">Разделы</h4>
+                <ul>
+                    <li><a href="#hero" data-i18n="nav.home">Главная</a></li>
+                    <li><a href="#problem" data-i18n="nav.problem">Проблема</a></li>
+                    <li><a href="#solutions" data-i18n="nav.solutions">Решения</a></li>
+                    <li><a href="#future" data-i18n="nav.future">Будущее</a></li>
+                </ul>
+            </div>
+            <div class="footer__social">
+                <h4 data-i18n="footer.social">Социальные сети</h4>
+                <div class="footer__social-links">
+                    <a href="#" class="social-link" aria-label="Telegram">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                    </a>
+                    <a href="#" class="social-link" aria-label="GitHub">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <p data-i18n="footer.copyright">© 2026 AI_Print. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="modal-copyright">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2 data-i18n="modal.copyright.title">Авторское право и оригинальность</h2>
+            <div class="modal__body">
+                <h3 data-i18n="modal.copyright.problem">Проблема</h3>
+                <p data-i18n="modal.copyright.problemText">Если обложку книги нарисовала нейросеть, кому принадлежат права? Издательству? Оператору промпта? Или никому?</p>
+                
+                <h3 data-i18n="modal.copyright.aspect">Этический аспект</h3>
+                <p data-i18n="modal.copyright.aspectText">Использование работ живых художников для обучения ИИ без их согласия. В полиграфии это остро стоит при создании иллюстраций для упаковки и журналов.</p>
+                
+                <h3 data-i18n="modal.copyright.arguments">Аргументы ЗА и ПРОТИВ</h3>
+                <table class="modal__table">
+                    <tr>
+                        <th data-i18n="modal.copyright.forAI">ЗА ИИ</th>
+                        <th data-i18n="modal.copyright.againstAI">ПРОТИВ ИИ</th>
+                    </tr>
+                    <tr>
+                        <td data-i18n="modal.copyright.for1">Демократизация творчества</td>
+                        <td data-i18n="modal.copyright.against1">Нарушение авторских прав</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="modal.copyright.for2">Снижение себестоимости</td>
+                        <td data-i18n="modal.copyright.against2">Обесценивание труда профессионалов</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="modal.copyright.for3">Ускорение процесса</td>
+                        <td data-i18n="modal.copyright.against3">Утрата оригинальности</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-fakes">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2 data-i18n="modal.fakes.title">Достоверность и «Галлюцинации»</h2>
+            <div class="modal__body">
+                <h3 data-i18n="modal.fakes.problem">Проблема</h3>
+                <p data-i18n="modal.fakes.problemText">ИИ может сгенерировать текст с ошибками или фотореалистичное изображение события, которого не было.</p>
+                
+                <h3 data-i18n="modal.fakes.risk">Риск</h3>
+                <p data-i18n="modal.fakes.riskText">Печатное слово исторически воспринимается как «истина в последней инстанции» (в отличие от интернета). Если в учебнике или газете будет напечатан сгенерированный фейк, ущерб будет колоссальным, так как тираж нельзя удалить кнопкой «Delete».</p>
+                
+                <h3 data-i18n="modal.fakes.examples">Примеры рисков</h3>
+                <ul>
+                    <li data-i18n="modal.fakes.example1">Фейковые фотографии в газетах</li>
+                    <li data-i18n="modal.fakes.example2">Ошибочные данные в учебной литературе</li>
+                    <li data-i18n="modal.fakes.example3">Искажённые исторические факты в книгах</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-jobs">
+        <div class="modal__overlay"></div>
+        <div class="modal__content">
+            <button class="modal__close">&times;</button>
+            <h2 data-i18n="modal.jobs.title">Рынок труда: Оптимизация vs Увольнения</h2>
+            <div class="modal__body">
+                <h3 data-i18n="modal.jobs.who">Кто под ударом</h3>
+                <ul>
+                    <li data-i18n="modal.jobs.who1">Иллюстраторы</li>
+                    <li data-i18n="modal.jobs.who2">Цветокорректоры</li>
+                    <li data-i18n="modal.jobs.who3">Верстальщики рутинной продукции</li>
+                    <li data-i18n="modal.jobs.who4">Корректоры текстов</li>
+                </ul>
+                
+                <h3 data-i18n="modal.jobs.solution">Этический выход: Reskilling</h3>
+                <table class="modal__table">
+                    <tr>
+                        <th data-i18n="modal.jobs.oldRoles">Старые роли</th>
+                        <th data-i18n="modal.jobs.newRoles">Новые роли</th>
+                    </tr>
+                    <tr>
+                        <td data-i18n="modal.jobs.old1">Дизайнеры</td>
+                        <td data-i18n="modal.jobs.new1">Арт-директора нейросетей</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="modal.jobs.old2">Печатники</td>
+                        <td data-i18n="modal.jobs.new2">Операторы цифровых экосистем</td>
+                    </tr>
+                    <tr>
+                        <td data-i18n="modal.jobs.old3">Корректоры</td>
+                        <td data-i18n="modal.jobs.new3">Редакторы ИИ-контента</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
